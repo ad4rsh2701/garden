@@ -1,0 +1,92 @@
+---
+layout: base.njk
+---
+<div class="wrap">
+
+  <section id="hero">
+    <p class="label">// hello</p>
+    <h1>{{ site.name }}</h1>
+    <p class="sub">{{ site.role }}</p>
+  </section>
+
+  <hr />
+
+  <section id="about">
+    <p class="label">// about</p>
+    <div class="about-box">
+      <p class="about-text">{{ site.about }}</p>
+    </div>
+  </section>
+
+  <hr />
+
+  <section id="experience">
+    <p class="label">// experience</p>
+    {% for job in site.experience %}
+    <div class="exp-card">
+      <div>
+        <p class="exp-role">{{ job.role }}</p>
+        <p class="exp-company">{{ job.company }}</p>
+      </div>
+      <span class="exp-period">{{ job.period }}</span>
+    </div>
+    {% endfor %}
+  </section>
+
+  <hr />
+
+  <section id="projects">
+    <p class="label">// projects</p>
+    {% for project in project.list %}
+    {% if project.featured %}
+    <div class="project">
+      <div>
+        <p class="project-name">{{ project.name }}</p>
+        <p class="project-desc">{{ project.desc }}</p>
+        <div class="tags">
+          {% for tag in project.tags %}
+          <span class="tag">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      <a href="{{ project.link }}" class="project-link">↗ github</a>
+    </div>
+    {% endif %}
+    {% endfor %}
+    <a href="/projects" class="view-all">view all projects →</a>
+  </section>
+
+  <hr />
+
+  <section id="contact">
+    <p class="label">// contact</p>
+    <div class="contact-box">
+      <div class="contact-line" id="email-copy" title="click to copy">
+        <span class="contact-key">email</span>
+        <span class="contact-val">adarsharyan2701@gmail.com</span>
+      </div>
+      <a class="contact-line" href="https://github.com/ad4rsh2701" target="_blank" rel="noopener">
+        <span class="contact-key">github</span>
+        <span class="contact-val">ad4rsh2701 ↗</span>
+      </a>
+      <a class="contact-line" href="https://linkedin.com/in/adarsh2701" target="_blank" rel="noopener">
+        <span class="contact-key">linkedin</span>
+        <span class="contact-val">adarsh2701 ↗</span>
+      </a>
+    </div>
+  </section>
+
+</div>
+
+
+<div class="toast" id="toast">copied to clipboard!</div>
+
+<script>
+  const toast  = document.getElementById('toast');
+  document.getElementById('email-copy').addEventListener('click', () => {
+    navigator.clipboard.writeText('adarsharyan2701@gmail.com').then(() => {
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2000);
+    });
+  });
+</script>
