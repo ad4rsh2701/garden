@@ -1,18 +1,6 @@
 ---
 layout: base.njk
 ---
-
-<nav>
-  <a href="/" class="logo">{{ site.project }}</a>
-  <div class="nav-links">
-    <a href="/">home</a>
-    <a href="/projects">projects</a>
-    <a href="/blog">blog</a>
-    <a href="#contact">contact</a>
-    <button id="theme-toggle">[ dark ]</button>
-  </div>
-</nav>
-
 <div class="wrap">
 
   <section id="hero">
@@ -49,7 +37,7 @@ layout: base.njk
 
   <section id="projects">
     <p class="label">// projects</p>
-    {% for project in site.projects %}
+    {% for project in project.list %}
     {% if project.featured %}
     <div class="project">
       <div>
@@ -90,36 +78,11 @@ layout: base.njk
 
 </div>
 
-<footer>
-  <div class="footer-left">
-    <a href="https://github.com/ad4rsh2701/garden" class="footer-link">github ↗</a>
-    <span>built with 11ty</span>
-  </div>
-  <div class="footer-right">
-    <span>© 2026 Adarsh Aryan</span>
-    <span>MIT license</span>
-  </div>
-</footer>
 
 <div class="toast" id="toast">copied to clipboard!</div>
 
 <script>
-  const toggle = document.getElementById('theme-toggle');
   const toast  = document.getElementById('toast');
-
-  function setTheme(dark) {
-    document.body.classList.toggle('dark', dark);
-    document.documentElement.classList.toggle('dark', dark);
-    toggle.textContent = dark ? '[ light ]' : '[ dark ]';
-    localStorage.setItem('theme', dark ? 'dark' : 'light');
-  }
-
-  setTheme(localStorage.getItem('theme') === 'dark');
-
-  toggle.addEventListener('click', () => {
-    setTheme(!document.body.classList.contains('dark'));
-  });
-
   document.getElementById('email-copy').addEventListener('click', () => {
     navigator.clipboard.writeText('adarsharyan2701@gmail.com').then(() => {
       toast.classList.add('show');
