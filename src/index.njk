@@ -37,7 +37,7 @@ layout: base.njk
 
   <section id="projects">
     <p class="label">// projects</p>
-    {% for project in site.projects %}
+    {% for project in project.list %}
     {% if project.featured %}
     <div class="project">
       <div>
