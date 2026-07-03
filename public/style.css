@@ -54,12 +54,13 @@ nav {
     z-index: 100;
 }
 
-.logo { font-size: 13px; font-weight: 500; color: var(--text-muted); }
+.logo { font-size: 13px;  color: var(--text-muted); text-decoration: none;}
+.logo:hover { color: var(--text); font-style: oblique; }
 
 .nav-links { display: flex; align-items: center; gap: 1.5rem; }
 .nav-links a { font-size: 12px; color: var(--text-muted); text-decoration: none; }
-.nav-links a:hover,
-#theme-toggle:hover { color: var(--text); }
+.nav-links a:hover { color: var(--text); font-style: oblique; }
+#theme-toggle:hover { color: var(--text); font-style: oblique; }
 
 #theme-toggle {
     font-family: 'JetBrains Mono', monospace;
@@ -69,6 +70,37 @@ nav {
     color: var(--text-faint);
     cursor: pointer;
     padding: 0;
+}
+
+/* Mobile Navigation Styles */
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+/* only for screens smaller than 600px */
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+    }
+    .hamburger {
+        display: block;
+    }
+    .nav-links {
+        display: none; /* hide by default */
+        flex-direction: column;
+        width: 100%;
+        padding-top: 1rem;
+        gap: 1rem;
+    }
+    /* Class added by JavaScript to show the menu */
+    .nav-links.open {
+        display: flex;
+    }
 }
 
 /* ── layout ── */
@@ -180,7 +212,7 @@ h1 { font-size: 32px; font-weight: 500; margin-bottom: 0.4rem; }
 .contact-line:hover { background: var(--hover-bg); }
 
 .contact-key { color: var(--text-faint); min-width: 60px; }
-.contact-val { color: var(--text); }
+.contact-val { color: var(--text);}
 
 /* ── footer ── */
 footer {
