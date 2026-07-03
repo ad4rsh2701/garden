@@ -5,10 +5,10 @@
 
 /* ── tokens ── */
 :root {
-    --bg:         #FFF8F3;  /* warmer cream */
-    --bg-card:    #FFFCF9;  /* lighter than bg, cards pop */
-    --bg-nav:     #FFF5F0;  /* slightly darker than bg */
-    --border:     #D8D2C8;  /* warm grey border */
+    --bg:         #FFF8F3;
+    --bg-card:    #FFFCF9;
+    --bg-nav:     #FFF5F0;
+    --border:     #D8D2C8;
     --text:       #1A1814;
     --text-muted: #5C5852;
     --text-faint: #8C887F;
