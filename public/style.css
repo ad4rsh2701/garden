@@ -97,9 +97,6 @@ nav {
 }
 
 @media (max-width: 600px) {
-    .landing-toggle {
-        display: block !important;
-    }
     nav { flex-wrap: wrap; }
     .hamburger { display: block; }
     .nav-links { display: none; flex-direction: column; width: 100%; padding-top: 1rem; gap: 1rem; }
@@ -122,7 +119,7 @@ nav {
     flex-direction: column;
     justify-content: center;
     position: relative;
-    min-width: 400px;
+    width: 100%;
     z-index: 1;
 }
 
