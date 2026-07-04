@@ -59,10 +59,10 @@ layout: base.njk
   <section id="contact">
     <p class="label">// contact</p>
     <div class="contact-box">
-      <div class="contact-line" id="email-copy" title="click to copy">
+      <button type="button" class="contact-line" id="email-copy" title="click to copy">
         <span class="contact-key">email</span>
         <span class="contact-val">adarsharyan2701@gmail.com</span>
-      </div>
+      </button>
       <a class="contact-line" href="https://github.com/ad4rsh2701" target="_blank" rel="noopener">
         <span class="contact-key">github</span>
         <span class="contact-val">ad4rsh2701 ↗</span>
@@ -81,10 +81,13 @@ layout: base.njk
 
 <script>
   const toast  = document.getElementById('toast');
-  document.getElementById('email-copy').addEventListener('click', () => {
-    navigator.clipboard.writeText('adarsharyan2701@gmail.com').then(() => {
+  document.getElementById('email-copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('adarsharyan2701@gmail.com');
       toast.classList.add('show');
       setTimeout(() => toast.classList.remove('show'), 2000);
-    });
+    } catch (err) {
+      console.error('Failed to copy email to clipboard', err);
+    }
   });
 </script>
