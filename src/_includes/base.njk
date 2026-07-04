@@ -27,17 +27,24 @@
   <nav>
     <a href="/" class="logo">{{ site.project }}</a>
 
-    <!-- Mobile Menu Button -->
+    {% if not landing %}
     <button id="mobile-menu-btn" class="hamburger">☰</button>
+    {% endif %}
 
     <div id="nav-links" class="nav-links">
-      <!-- 11ty dynamically checks if the URL matches to add the active class -->
+      {% if not landing %}
       <a href="/me" class="{% if '/me' in page.url %}nav-active{% endif %}">me</a>
       <a href="/projects" class="{% if '/projects' in page.url %}nav-active{% endif %}">projects</a>
       <a href="/blog" class="{% if '/blog' in page.url %}nav-active{% endif %}">blog</a>
       <a href="/contact" class="{% if '/contact' in page.url %}nav-active{% endif %}">contact</a>
+      {% endif %}
+      {% if not landing %}
       <button id="theme-toggle">[ go dark ]</button>
+      {% endif %}
     </div>
+    {% if landing %}
+    <button id="theme-toggle">[ go dark ]</button>
+    {% endif %}
   </nav>
 
   {{ content | safe }}
@@ -72,14 +79,14 @@
 
     // --- Mobile Menu Logic ---
     const menuBtn = document.getElementById('mobile-menu-btn');
-    const navLinks = document.getElementById('nav-links');
-
-    menuBtn.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
-      // Change icon to 'X' when open
-      menuBtn.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
-    });
-
+    if (menuBtn) {
+      const navLinks = document.getElementById('nav-links');
+      menuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+        // Change icon to 'X' when open
+        menuBtn.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
+      });
+    }
   </script>
 </body>
 </html>

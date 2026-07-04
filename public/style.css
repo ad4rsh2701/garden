@@ -50,7 +50,7 @@ body::before {
             linear-gradient(var(--border) 1px, transparent 1px),
             linear-gradient(90deg, var(--border) 1px, transparent 1px);
     background-size: 40px 40px;
-    opacity: 0.2;
+    opacity: 0.15;
     pointer-events: none;
 }
 
@@ -97,6 +97,9 @@ nav {
 }
 
 @media (max-width: 600px) {
+    .landing-toggle {
+        display: block !important;
+    }
     nav { flex-wrap: wrap; }
     .hamburger { display: block; }
     .nav-links { display: none; flex-direction: column; width: 100%; padding-top: 1rem; gap: 1rem; }
@@ -304,11 +307,11 @@ footer {
     letter-spacing: -0.5px;
 }
 
-.landing-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 1.5rem;}
+.landing-sub { font-size: 13px; color: var(--text-faint); margin-bottom: 1.5rem;}
 
 .cursor {
     display: inline-block;
-    color: var(--text);
+    color: var(--text-faint);
     animation: blink 1s step-end infinite;
 }
 
