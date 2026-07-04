@@ -32,9 +32,10 @@
 
     <div id="nav-links" class="nav-links">
       <!-- 11ty dynamically checks if the URL matches to add the active class -->
+      <a href="/me" class="{% if '/me' in page.url %}nav-active{% endif %}">me</a>
       <a href="/projects" class="{% if '/projects' in page.url %}nav-active{% endif %}">projects</a>
       <a href="/blog" class="{% if '/blog' in page.url %}nav-active{% endif %}">blog</a>
-      <a href="/#contact">contact</a>
+      <a href="/contact" class="{% if '/contact' in page.url %}nav-active{% endif %}">contact</a>
       <button id="theme-toggle">[ go dark ]</button>
     </div>
   </nav>
