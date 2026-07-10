@@ -2,16 +2,16 @@ module.exports = {
     project: "garden",
     name: "Adarsh Aryan",
     role: "Systems & Security Student",
-    about: "I build fast, lean and secure software. Interested in systems programming, performance, malware analysis and building tools that get out of the way. Currently studying at NFSU Delhi.",
+    about: "I dabble with things below the application layer, build tools that get out of the way, and am exploring kernel development, CUDA and Quantum Computing.",
     experience: [
         {
             role: "VADR & Malware Analysis Intern",
-            company: "Accelleron India Pvt. Ltd.",
+            company: "Accelleron (ABB's Turbocharge Spin-off), Vadodara, India",
             period: "May – June 2026"
         },
         {
             role: "Summer Trainee",
-            company: "Oil and Gas Corporation (ONGC)",
+            company: "Oil and Natural Gas Corporation (ONGC), Vadodara, India",
             period: "July 2026"
         }
     ],
