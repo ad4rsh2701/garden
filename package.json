@@ -1,6 +1,6 @@
 {
   "name": "garden",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A webpage for myself, it's a hub for all my projects and blogs.",
   "main": "index.js",
   "scripts": {
