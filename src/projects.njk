@@ -6,7 +6,7 @@ layout: base.njk
 
   <section id="projects">
     <p class="label">// projects</p>
-    {% for project in project.list %}
+    {% for project in project_meta.list %}
     <div class="project-full">
       <div class="project-full-header">
         <div>
@@ -15,7 +15,6 @@ layout: base.njk
         </div>
         <a href="{{ project.link }}" class="project-link">↗ github</a>
       </div>
-      <p class="project-long-desc">{{ project.longDesc }}</p>
       <div class="project-meta">
         <div class="tags">
           {% for tag in project.stack %}
@@ -23,10 +22,8 @@ layout: base.njk
           {% endfor %}
         </div>
         <div class="project-meta-right">
-          {% if project.release %}
-          <a href="{{ project.releaseLink }}" class="meta-pill">{{ project.release }}</a>
-          {% endif %}
-          <span class="meta-pill">{{ project.license }}</span>
+          <span class="tag">{{ project.release }}</span>
+          <span class="tag">{{ project.license }}</span>
         </div>
       </div>
     </div>
