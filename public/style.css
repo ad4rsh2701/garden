@@ -190,7 +190,6 @@ h1 { font-size: 32px; font-weight: 500; margin-bottom: 0.4rem; z-index: 1; }
     transition: background 0.15s;
 }
 .project:last-child { margin-bottom: 0; }
-.project:hover { background: var(--hover-bg); }
 
 .project-name { font-size: 13px; font-weight: 500; margin-bottom: 0.25rem; color: var(--text); }
 .project-desc { font-size: 12px; color: var(--text-muted); }

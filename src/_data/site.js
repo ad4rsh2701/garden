@@ -15,9 +15,4 @@ module.exports = {
             period: "July 2026"
         }
     ],
-    contact: {
-        email: "adarsh.dev@proton.me",
-        github: "github.com/ad4rsh2701",
-        linkedin: "linkedin.com/in/adarsh2701"
-    }
 };
