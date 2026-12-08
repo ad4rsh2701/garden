@@ -22,14 +22,11 @@ layout: base.njk
           {% endfor %}
         </div>
         <div class="project-meta-right">
-          {% if project.release %}
-          <a href="{{ project.releaseLink }}" class="meta-pill">{{ project.release }}</a>
-          {% endif %}
-          <span class="meta-pill">{{ project.license }}</span>
+          <span class="tag">{{ project.release }}</span>
+          <span class="tag">{{ project.license }}</span>
         </div>
       </div>
     </div>
-    <a href={{ project.page }} class="project-more">{{ project.more }} </a>
     {% endfor %}
 
   </section>

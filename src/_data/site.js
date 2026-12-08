@@ -10,13 +10,13 @@ module.exports = {
             period: "May – June 2026"
         },
         {
-            role: "Summer Trainee",
+            role: "Summer Trainee (Computer Science)",
             company: "Oil and Natural Gas Corporation (ONGC), Vadodara, India",
             period: "July 2026"
         }
     ],
     contact: {
-        email: "adarsharyan2701@gmail.com",
+        email: "adarsh.dev@proton.me",
         github: "github.com/ad4rsh2701",
         linkedin: "linkedin.com/in/adarsh2701"
     }
