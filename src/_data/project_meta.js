@@ -56,6 +56,17 @@ module.exports = {
             featured: false
         },
         {
+            name: "sqb",
+            desc: "Scheduler for Quantum Backends",
+            tags: ["Python", "Scheduler", "ML"],
+            stack: ["Python", "Scheduler", "ML", "Paper-based"],
+            release: "in-progress",
+            releaseLink: "https://github.com/ad4rsh2701/sqb/releases",
+            license: "MIT",
+            link: "https://github.com/ad4rsh2701/sqb",
+            featured: false
+        },
+        {
             name: "garden",
             desc: "this website, literally",
             tags: ["Nunjucks", "Eleventy", "CSS", "JavaScript"],
